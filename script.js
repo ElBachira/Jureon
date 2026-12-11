@@ -111,7 +111,7 @@ const AMIGOS = {
 /* ============================================= */
 
 const $ = s => document.querySelector(s);
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&', '<': '<', '>': '>', '"': '"', "'": ''' }[c]));
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '\x26amp;', '<': '\x26lt;', '>': '\x26gt;', '"': '\x26quot;', "'": '\x26#39;' }[c]));
 const fmt = s => esc(s).replace(/\*(.+?)\*/g, '<span class="hl">$1</span>');
 const list = v => [].concat(v || []).filter(Boolean);
 /* a prueba de despistes: acepta "texto" o ["texto"]; y en pares, ["Etiqueta"] o ["Etiqueta","Texto"] */
@@ -134,7 +134,7 @@ const isUpd = k => /actualiz/i.test(k);
 const ICO = [
   [/nombre/i, 'fa-signature'],
   [/edad/i, 'fa-cake-candles'],
-  [/ocupaci|trabajo|oficio/i, 'fa-briefcase'],
+  [/ocupaci|trabajo|oficio/i, 'fa-id-badge'],   /* ocupación: gafete de trabajo, sirve para cualquier oficio */
   [/altura|estatura/i, 'fa-ruler-vertical'],
   [/g[eé]nero|sexo/i, 'fa-venus-mars'],
   [/cumple|nacimiento/i, 'fa-gift'],
@@ -157,16 +157,16 @@ $('#ver').innerHTML =
   [...rows(BOT.side), ...(upd ? [upd] : [])].map(([k, v]) => `<p><b>${fmt(k)}</b> <span>${fmt(v)}</span></p>`).join('') +
   (BOT.inspired ? `<p class="mark"><span>Bot inspirado en ${fmt(BOT.inspired)}.</span></p>` : '');
 
-/* Paleta de barras: azul niebla, pizarra, púrpura medianoche, vino ciruela y lila plata */
+/* Paleta de barras (de la paleta del fondo): escarcha, crepúsculo, rosa seca, hueso, niebla, rubor, plata */
 const PAL = [
-  ['#9CC0D6', '#456B82'],
-  ['#B3A4D4', '#4B2F6F'],
-  ['#B96B90', '#592444'],
-  ['#86A5BE', '#2E4156'],
-  ['#DED4EC', '#7E6A99'],
-  ['#C78FB0', '#693055'],
-  ['#A4C2D4', '#39556E'],
-  ['#C9BDD6', '#4B2F6F']
+  ['#C9D6E3', '#5E7489'],
+  ['#B9BBD9', '#4B4E63'],
+  ['#EE8FAA', '#8B3F5E'],
+  ['#EBDCC1', '#9A8460'],
+  ['#A9BDD0', '#3F5166'],
+  ['#F2B6C7', '#A34B6C'],
+  ['#DDE3EA', '#7F8FA1'],
+  ['#D7C9B3', '#6E5A6B']
 ];
 const RT = rows(BOT.rating);
 if (RT.length) {
@@ -215,11 +215,16 @@ strip.innerHTML = GR.map(([t, k, f]) => {
       : `<a class="bt" href="${esc(b.url)}" title="${esc(b.nombre)}"><img src="${esc(b.imagen)}" alt="" loading="lazy" decoding="async"><span>${esc(b.nombre)}</span></a>`).join('') + '</div></section>' : '';
 }).join('') || '<p class="empty">Los bots aparecerán aquí ♡</p>';
 
-/* cielo nocturno: gotas de rocío + destellos plateados + luciérnagas */
+/* cielo nocturno: pétalos de rosa seca + copos + destellos de hueso + polvo de plata */
 const rnd = (a, b) => a + Math.random() * (b - a);
-$('#sky').innerHTML = Array.from({ length: 28 }, (_, k) => k < 10
-  ? `<i class="sp dw fas ${k % 2 ? 'fa-droplet' : 'fa-star'}" style="left:${rnd(2, 96)}%;top:${rnd(0, 94)}%;font-size:${rnd(9, 17)}px;--r:${rnd(-25, 25)}deg;animation-duration:${rnd(9, 16)}s;animation-delay:-${rnd(0, 12)}s"></i>`
-  : `<i class="sp ff" style="left:${rnd(2, 98)}%;top:${rnd(2, 98)}%;--s:${rnd(3, 7)}px;animation-duration:${rnd(2.6, 5.2)}s;animation-delay:-${rnd(0, 5)}s"></i>`).join('');
+const f1 = (a, b) => rnd(a, b).toFixed(1);
+$('#sky').innerHTML = Array.from({ length: 34 }, (_, k) => k < 8
+  ? `<i class="sp pt" style="left:${f1(0, 98)}%;--w:${f1(9, 15)}px;--dx:${f1(-14, 14)}vw;--r:${f1(160, 420)}deg;animation-duration:${f1(15, 27)}s;animation-delay:-${f1(0, 26)}s"></i>`
+  : k < 16
+  ? `<i class="sp fl fas fa-snowflake" style="left:${f1(0, 98)}%;font-size:${f1(8, 14)}px;--dx:${f1(-8, 8)}vw;--r:${f1(-200, 200)}deg;animation-duration:${f1(18, 32)}s;animation-delay:-${f1(0, 30)}s"></i>`
+  : k < 24
+  ? `<i class="sp gl fas fa-star" style="left:${f1(2, 96)}%;top:${f1(0, 94)}%;font-size:${f1(7, 13)}px;animation-duration:${f1(2.8, 5.4)}s;animation-delay:-${f1(0, 5)}s"></i>`
+  : `<i class="sp ff" style="left:${f1(2, 98)}%;top:${f1(2, 98)}%;--s:${f1(3, 6)}px;animation-duration:${f1(2.6, 5.2)}s;animation-delay:-${f1(0, 5)}s"></i>`).join('');
 
 const au = $('#au'), S = arr(BOT.songs).filter(s => s && typeof s === 'object'), cv = $('#dimg'), LB = $('#lall');
 let si = 0, li = -1;
