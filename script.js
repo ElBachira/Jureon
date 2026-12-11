@@ -16,15 +16,15 @@
    - Resalte ............... pon *asteriscos* alrededor de lo que quieras resaltar
    ================================================= */
 const BOT = {
-  name: "Winsley Wyndham",
+  name: "Jureon Golding",
   url: "https://elbachira.github.io/Winsley/",
   img: "stellan.png",
   data: [
-    ["Nombre", "Winsley Wyndham"],
-    ["Edad", "28 años"],
-    ["Ocupación", "Empresario"],
-    ["Altura", "1.87 m"],
-    ["Última actualización", "02/12/2026"]
+    ["Nombre", "Jureon Golding"],
+    ["Edad", "19 años"],
+    ["Ocupación", "Estudiante"],
+    ["Altura", "1.82 m"],
+    ["Última actualización", "12/12/2026"]
   ],
   note: "Más bots",
   quote: "Winsley Wyndham, un magnate marcado por *graves quemaduras* y la *pérdida de una pierna* en su juventud, oculta sus inseguridades tras una *fachada de hielo*, sarcasmo y frialdad. Tras tres matrimonios fallidos, decidió *casarse por amor* con la única mujer que le dio paz años atrás. Devoto y posesivo a puertas cerradas, *ignora la trampa* detrás de su boda, mientras la distancia de ella despierta *sus peores celos*.",
@@ -41,55 +41,43 @@ const BOT = {
   ],
   tags: ["Matrimonio Arreglado", "Chantaje", "¿Tragedia?"],
   songs: [{
-    title: "Flawless",
-    artist: "The Neighbourhood",
+    title: "Love Like You",
+    artist: "Rebecca Sugar",
     src: "song.mp3",
-    cover: "https://www.image2url.com/r2/default/images/1796237032988-0f33da6b-24b0-4d86-ac4c-78dc114f90bd.jpeg",
+    cover: "https://www.image2url.com/r2/default/images/1797026859296-8ecc97c8-acbc-4cb6-baf3-8ee2e8089fcc.jpg",
     lyrics: [
-      ["0:19", "Ella planeó un año por adelantado"],
-      ["0:22", "Él dijo: «vamos viendo sobre la marcha»"],
-      ["0:23", "Ella no quería que él huyera"],
-      ["0:25", "Él no quería que ella tuviera miedo"],
-      ["0:28", "Nadie dijo que sería fácil, sabían que era duro"],
-      ["0:32", "Pero qué mala suerte"],
-      ["0:35", "Hoy me enamoré, no hay muchas palabras que puedas decir"],
-      ["0:42", "Que logren hacerme cambiar de opinión"],
-      ["0:47", "Ella es suficiente para mí, está enamorada de mí"],
-      ["0:53", "Eres una muñeca, eres perfecta"],
-      ["1:00", "Pero ya no puedo esperar a que el amor nos destruya"],
-      ["1:05", "Ya no puedo esperar al amor"],
-      ["1:10", "El único defecto es que eres perfecta"],
-      ["1:17", "Pero ya no puedo esperar a que el amor nos destruya"],
-      ["1:21", "Ya no puedo esperar al amor"],
-      ["1:24", "Así que ella guardó su corazón en una bolsa"],
-      ["1:27", "Él no se lo pediría de vuelta"],
-      ["1:30", "Él no quería que ella llorara"],
-      ["1:32", "Ella no quería estar triste"],
-      ["1:33", "Ella dijo: «más te vale no dejarme»"],
-      ["1:36", "Todo se va a ir a la mierda por días, semanas y meses, pero..."],
-      ["1:41", "Hoy me enamoré, no hay ni una palabra que puedas decir"],
-      ["1:48", "Que logre hacerme cambiar de opinión"],
-      ["1:53", "Ella es suficiente para mí, está enamorada de mí"],
-      ["1:59", "Eres una muñeca, eres perfecta"],
-      ["2:06", "Pero ya no puedo esperar a que el amor nos destruya"],
-      ["2:11", "Ya no puedo esperar al amor"],
-      ["2:16", "El único defecto es que eres perfecta"],
-      ["2:23", "Pero ya no puedo esperar a que el amor nos destruya"],
-      ["2:28", "Ya no puedo esperar al amor"],
-      ["2:32", "Cuando lo sumo todo, logro verlo"],
-      ["2:36", "El problema del amor es que me ciega"],
-      ["2:40", "Me sacude los pulmones, pero mi mente está"],
-      ["2:44", "Enredada entre tus pequeños defectos"],
-      ["2:50", "Tus defectos, tus defectos, tus defectos"],
-      ["3:05", "Eres una muñeca, eres perfecta"],
-      ["3:12", "Pero ya no puedo esperar a que el amor nos destruya"],
-      ["3:17", "Ya no puedo esperar al amor"],
-      ["3:21", "El único defecto es que eres perfecta"],
-      ["3:29", "Pero ya no puedo esperar a que el amor nos destruya"],
-      ["3:33", "Ya no puedo esperar al amor"],
-      ["3:36", "Esperar al amor, no esperaré al amor"],
-      ["3:44", "Esperar al amor, no esperaré al amor"],
-      ["3:52", "Esperar al amor"]
+      ["0:07", "Si tan solo pudiera empezar a ser"],
+      ["0:10", "La mitad de lo que piensas de mí"],
+      ["0:13", "Podría hacer cualquier cosa"],
+      ["0:15", "Incluso podría aprender a amar"],
+      ["0:19", "Cuando veo la forma en que actúas"],
+      ["0:22", "Preguntándome cuándo vas a volver"],
+      ["0:25", "Podría hacer cualquier cosa"],
+      ["0:27", "Incluso podría aprender a amar..."],
+      ["0:30", "Como tú"],
+      ["0:36", "Como tú"],
+      ["0:41", "Amar"],
+      ["0:43", "Como tú"],
+      ["0:54", "Siempre pensé que tal vez era alguien malo"],
+      ["0:57", "Ahora no me queda duda de que es verdad"],
+      ["1:00", "Porque..."],
+      ["1:01", "Pienso que eres tan bueno"],
+      ["1:03", "Y yo no soy nada como tú"],
+      ["1:06", "Mírate avanzar"],
+      ["1:08", "Simplemente te adoro"],
+      ["1:09", "Desearía saber..."],
+      ["1:13", "¿Qué te hace pensar que soy tan especial?"],
+      ["1:20", "Si tan solo pudiera empezar a hacer"],
+      ["1:23", "Algo que este bien para tí"],
+      ["1:26", "Haría cualquier cosa"],
+      ["1:29", "Incluso aprendería a amar..."],
+      ["1:38", "Cuando veo la forma en que miras"],
+      ["1:41", "Conmocionado por todo lo que tardó"],
+      ["1:44", "Podría hacer cualquier cosa"],
+      ["1:46", "Incluso podría aprender a amar"],
+      ["1:49", "Cómo tú"],
+      ["1:54", "Amar como tú"],
+      ["2:01", "Amarme como tú"]
     ]
   }]
 };
@@ -123,7 +111,7 @@ const AMIGOS = {
 /* ============================================= */
 
 const $ = s => document.querySelector(s);
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&', '<': '<', '>': '>', '"': '"', "'": ''' }[c]));
 const fmt = s => esc(s).replace(/\*(.+?)\*/g, '<span class="hl">$1</span>');
 const list = v => [].concat(v || []).filter(Boolean);
 /* a prueba de despistes: acepta "texto" o ["texto"]; y en pares, ["Etiqueta"] o ["Etiqueta","Texto"] */
