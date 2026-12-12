@@ -17,7 +17,7 @@
    ================================================= */
 const BOT = {
   name: "Jureon Golding",
-  url: "https://elbachira.github.io/Winsley/",
+  url: "https://elbachira.github.io/Jureon/",
   img: "stellan.png",
   data: [
     ["Nombre", "Jureon Golding"],
@@ -27,19 +27,18 @@ const BOT = {
     ["Última actualización", "12/12/2026"]
   ],
   note: "Más bots",
-  quote: "Winsley Wyndham, un magnate marcado por *graves quemaduras* y la *pérdida de una pierna* en su juventud, oculta sus inseguridades tras una *fachada de hielo*, sarcasmo y frialdad. Tras tres matrimonios fallidos, decidió *casarse por amor* con la única mujer que le dio paz años atrás. Devoto y posesivo a puertas cerradas, *ignora la trampa* detrás de su boda, mientras la distancia de ella despierta *sus peores celos*.",
-  desc: ["Tu rol: Eres la *cuarta esposa* de Winsley, atrapada en un *contrato secreto*: su madre salvará a la tuya si le das un heredero y luego *desapareces para siempre*. Vives una tortura diaria compartiendo su cama, soportando a su exesposa y al amigo que *arruinó tu pasado*, mientras tu frialdad alimenta las sospechas de un hombre que *te ama con desesperación*."],
+  quote: "Jureon Golding, el *chico popular* y encantador de la preparatoria, oculta un pasado marcado por el abandono y una *obsesión enfermiza* hacia su antiguo amigo de la infancia. Incapaz de aceptar su *propia sexualidad* ni el rechazo que sufrió años atrás, se infiltró en tu escuela para *destruir tu reputación* con mentiras y acoso. Sin embargo, tras su fachada de *crueldad y desprecio*, sigue guardando tus cosas en secreto y anhela desesperadamente tu atención.",
+  desc: ["Tu rol: Eres el *antiguo mejor amigo* de Jureon, a quien alejaste en la infancia por su actitud posesiva. Ahora soportas el *aislamiento y el acoso* que él mismo orquestó en tu contra, mientras intenta *quitarte a la chica* que te gusta por puros celos. Pese a sus golpes e insultos, tu *silenciosa resiliencia* y esa sonrisa triste que aún le dedicas lo están quebrando por dentro.."],
   role: "",
   side: [],
   inspired: "",
-  rating: [["🎭", "Drama", 5], ["🥀", "Angst", 5], ["🚩", "Red Flags", 3], ["🌶️", "Spicy", 4], ["✨", "Fantasía", 0], ["💌", "Amor", 5]],
+  rating: [["🎭", "Drama", 5], ["🥀", "Angst", 5], ["🚩", "Red Flags", 5], ["🌶️", "Spicy", 3.5], ["✨", "Fantasía", 0], ["💌", "Amor", 4.5]],
   plats: [
-    ["SillyTavern", "fa-beer-mug-empty", "https://drive.google.com/file/d/1GX7h70y3QLRE5nzxqUUmITlaArfJXghO/view?usp=drivesdk"],
-    ["Janitor", "fa-robot", "https://janitorai.com/characters/4d76dcd0-c872-46d1-bd2b-894d417978d6_character-winsley"],
-    ["Caveduck", "fa-dungeon", "https://caveduck.io/es/share/characters/e91fb122-9b70-4f9e-95de-e7eaaa2135f6?_share_hash="],
-    ["Dokichat", "fa-comments", "https://www.dokichat.club/es/chat/01a23924-8f9f-7a83-921e-24965b75b3e3"]
+    ["SillyTavern", "fa-beer-mug-empty", "https://drive.google.com/file/d/1QZZppoNsiiDvd86uqx7HJrDJYd270hjf/view?usp=drivesdk"],
+    ["Janitor", "fa-robot", "https://janitorai.com/characters/28de3301-9de3-45c0-8b6c-bcdba3b5bb57_character-jureon"],
+    ["Caveduck", "fa-dungeon", "https://caveduck.io/es/share/characters/229085c8-e2c1-4a11-89a9-5f24b80c92ce?_share_hash="]
   ],
-  tags: ["Matrimonio Arreglado", "Chantaje", "¿Tragedia?"],
+  tags: ["Boys Love (BL)", "Acoso Escolar", "Doble Cara"],
   songs: [{
     title: "Love Like You",
     artist: "Rebecca Sugar",
